@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>testimonials</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            border-radius: 2rem;
+            background-color:hsl(262, 90%, 96%);
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 4fr 1fr;
+            border: 1px solid black;
+            width: 80%;
+            height: 70%;
+            border-radius: 2rem;
+            gap: 1rem;
+            border: none;
+
+        }
+
+        .first-all {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            border-right: 1px solid black;
+            border-radius: 2rem;
+            gap: 1rem;
+            border: none;
+        }
+
+        .kira-white {
+            border: 1px solid black;
+            width: 100%;
+            height: 100%;
+            border-radius: 2rem;
+            background-color: white;
+        }
+
+        .daniel-jonathan {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            width: 100%;
+            border: 1px solid black;
+            border-radius: 2rem;
+            border: none;
+        }
+
+        .jeanette-patrick {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            width: 100%;
+            border: 1px solid black;
+            border-radius: 2rem;
+            border: none;
+            gap: 0.3rem;
+
+        }
+
+        .daniel,
+        .jonathan,
+        .jeanette,
+        .patrick {
+            border: 1px solid black;
+            width: 99%;
+            height: 100%;
+            border-radius: 2rem;
+        }
+
+        .daniel {
+            background-color: hsl(263, 55%, 52%);
+        }
+
+        .daniel-start,
+        .start-2,
+        .jeanette-start,
+        .patrick-start ,.kira-start{
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            margin: 1rem 2rem;
+            gap: 1rem;
+        }
+        .kira-start{
+            margin-left: 0.9rem;
+        }
+
+        .daniel-image,
+        .jonathan-image,
+        .jeanette-image,
+        .patrick-image,
+        .kira-image {
+            padding: 1px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: white;
+            margin-left: 1rem;
+            border: none;
+        }
+
+        .daniel-image img,
+        .jonathan-image img,
+        .jeanette-image img,
+        .patrick-image img,
+        .kira-image img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+        }
+
+        .jeanette {
+            background-color: hsl(0, 0%, 100%);
+        }
+
+        .patrick {
+            background-color: hsl(0, 0%, 7%);
+        }
+
+        .jonathan {
+            background-color: hsl(224, 10%, 45%);
+        }
+
+        .daniel-name,
+        .jonathan-name,
+        .jeanette-name,
+        .patrick-name,
+        .kira-name {
+            /* color: white; */
+            font-size: 1.1rem;
+            margin: 0;
+            margin-bottom: 0.3rem;
+        }
+
+        .daniel-verified,
+        .jonathan-verified,
+        .jeanette-verified,
+        .patrick-verified,
+        .kira-verified {
+            font-size: 0.8rem;
+            margin: 0;
+            margin-right: 1rem;
+        }
+
+        .daniel-text,
+        .jonathan-text,
+        .jeanette-text,
+        .patrick-text
+         {
+            color: white;
+            font-size: 1.8rem;
+            margin: 1rem 3rem;
+            text-align: start;
+        }
+        .kira-text{
+            font-size: 1.6rem;
+            color: black;
+            margin-left: 1.6rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .jeanette-text {
+            color: black;
+        }
+
+        .patrick-verified,
+        .patrick-name {
+            color: white;
+        }
+
+        .patrick-text {
+            font-size: 1.7rem;
+        }
+       
+       
+
+        .daniel-text2,
+        .jonathan-text2,
+        .jeanette-text2,
+        .patrick-text2
+         {
+            font-size: 1.2rem;
+            color: hsl(260, 20%, 83%);
+            margin: 1.5rem 2.4rem;
+        }
+        .kira-text2{
+            font-size: 1.1rem;
+            color: black;
+            margin: 0 1.09082025289rem;
+            margin-bottom: 0;
+        }
+        .kira-text3{
+            font-size: 1.1rem;
+            color: black;
+            margin: 0 0.9rem;
+        }.kira-white{
+            background-color: white;
+        }
+        @media screen and (max-width:375px){
+            .container,.first-all,.daniel-jonathan,.jeanette-patrick{
+                display: flex;
+                flex-direction: column;
+                width: 99%;
+                gap: 2rem;
+            }
+            .daniel-text{
+                font-size: 1.3rem;
+            }
+            .daniel-text2{
+                font-size: 0.8rem;
+                line-height: 1rem;
+                margin: 1rem 2.7rem;
+            }
+           body{
+            align-items: flex-start;
+            height: 150vh;
+            margin: 4rem 1rem;
+           }
+           .jonathan-text{
+            font-size: 1.2rem;
+           }
+           .jonathan-text2{
+            font-size: 0.8rem;
+            margin-top: 1rem;
+           }
+           .jeanette-text{
+            font-size: 1.2rem;
+           }
+           .jeanette-text2{
+            font-size: 0.8rem;
+            margin-top: 1rem;
+           }
+           .patrick-text{
+            font-size: 1.4rem;
+            margin: 1rem 2.1rem ;
+           }
+           .patrick-text2{
+            font-size: 0.85rem;
+            margin: 1rem 2.1rem ;
+           }
+           .kira-text{
+            font-size: 1.5rem;
+            margin: 1rem 2.25rem;
+           }
+           .kira-text2{
+            font-size: 0.9rem;
+            margin: 0 2.2rem;
+           }
+           .kira-text3{
+            font-size: 0.9rem;
+            margin: 0 2rem;
+            margin-bottom: 1rem;
+           }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="first-all">
+            <div class="daniel-jonathan">
+                <div class="daniel">
+                    <div class="daniel-start">
+                        <div class="daniel-image">
+                            <img src="../images/image-daniel.jpg" alt="">
+                        </div>
+                        <div class="daniel-info">
+                            <p class="daniel-name">Daniel Clifford</p>
+                            <p class="daniel-verified">Verified Graduate</p>
+                        </div>
+                    </div>
+                    <p class="daniel-text">I received a job offer mid-course, and the subjects I learned were current,
+                        if not more so,
+                        in the company I joined. I honestly feel I got every penny’s worth.</p>
+                    <p class="daniel-text2">
+                        “ I was an EMT for many years before I joined the bootcamp. I’ve been looking to make a
+                        transition and have heard some people who had an amazing experience here. I signed up
+                        for the free intro course and found it incredibly fun! I enrolled shortly thereafter.
+                        The next 12 weeks was the best - and most grueling - time of my life. Since completing
+                        the course, I’ve successfully switched careers, working as a Software Engineer at a VR startup.
+                        ”
+                    </p>
+                </div>
+                <div class="jonathan">
+                    <div class="start-2">
+                        <div class="jonathan-image">
+                            <img src="../images/image-jonathan.jpg" alt="">
+                        </div>
+                        <div class="jonathan-info">
+                            <p class="jonathan-name">Jonathan Walters</p>
+                            <p class="jonathan-verified">Verified Graduate</p>
+                        </div>
+                    </div>
+                    <p class="jonathan-text">The team was very supportive and kept me motivated</p>
+                    <p class="jonathan-text2">“ I started as a total newbie with virtually no coding skills. I now work
+                        as a mobile engineer
+                        for a big company. This was one of the best investments I’ve made in myself. ”</p>
+                </div>
+            </div>
+            <div class="jeanette-patrick">
+                <div class="jeanette">
+                    <div class="jeanette-start">
+                        <div class="jeanette-image">
+                            <img src="../images/image-jeanette.jpg" alt="">
+                        </div>
+                        <div class="jeanette-info">
+                            <p class="jeanette-name">Jeanette Harmon</p>
+                            <p class="jeanette-verified">Verified Graduate</p>
+                        </div>
+                    </div>
+                    <p class="jeanette-text"> An overall wonderful and rewarding experience</p>
+                    <p class="jeanette-text2"> “ Thank you for the wonderful experience! I now have a job I really
+                        enjoy, and make a good living
+                        while doing something I love. ”</p>
+                </div>
+                <div class="patrick">
+                    <div class="patrick-start">
+                        <div class="patrick-image">
+                            <img src="../images/image-patrick.jpg" alt="">
+                        </div>
+                        <div class="patrick-info">
+                            <p class="patrick-name">Patrick Abrams</p>
+                            <p class="patrick-verified">Verified Graduate</p>
+                        </div>
+                    </div>
+                    <p class="patrick-text">
+                        Awesome teaching support from TAs who did the bootcamp themselves. Getting guidance from them
+                        and
+                        learning from their experiences was easy.</p>
+                    <p class="patrick-text2"> “ The staff seem genuinely concerned about my progress which I find really
+                        refreshing. The program
+                        gave me the confidence necessary to be able to go out in the world and present myself as a
+                        capable
+                        junior developer. The standard is above the rest. You will get the personal attention you need
+                        from
+                        an incredible community of smart and amazing people. ”</p>
+                </div>
+            </div>
+        </div>
+        <div class="kira-white">
+          <div class="kira-start">
+              <div class="kira-image">
+                <img src="../images/image-kira.jpg" alt="">
+            </div>
+            <div class="kira-info">
+                <p class="kira-name">Kira Smith</p>
+                <p class="kira-verified">Verified Graduate</p>
+            </div>
+          </div>
+            <p class="kira-text"> Such a life-changing experience. Highly recommended!</p>
+            <p class="kira-text2"> “ Before joining the bootcamp, I’ve never written a line of code. I needed some
+                structure from
+                professionals who can help me learn programming step by step. I was encouraged to enroll by a former
+                student of theirs who can only say wonderful things about the program. The entire curriculum and staff
+                did not disappoint. They were very hands-on and I never had to wait long for assistance. The agile team
+                project, in particular, was outstanding. It took 
+            </p>
+            <p class="kira-text3">my learning to the next level in a way that no tutorial
+                could ever have. In fact, I’ve often referred to it during interviews as an example of my developent
+                experience. It certainly helped me land a job as a full-stack developer after receiving multiple offers.
+                100% recommend! ”</p>
+        </div>
+    </div>
+</body>
+
+</html>
